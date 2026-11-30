@@ -13,14 +13,15 @@ Happy to meet online or in person for ideas, collaboration, consulting, or just 
 
 ## 🎬 AI 视频工作流 · AI Video Pipeline
 
-从拆解爆款、复刻效果，到账号运营与发布审核。<br>
-From analyzing viral videos and recreating effects to account operations and pre-publication reviews.
+从拆解爆款、复刻效果、修复废片，到账号运营与发布审核。<br>
+From analyzing viral videos, recreating effects, and fixing flawed takes to account operations and pre-publication reviews.
 
 | Project | Description | Stars |
 | :--- | :--- | :---: |
 | [**rea-video**](https://github.com/JuneYaooo/rea-video) | 逐镜拆解拍摄、剪辑与 AI 效果，生成视频复刻方案<br>Break down filming, editing, and AI effects shot by shot, with a plan to recreate them. | [![Stars](https://img.shields.io/github/stars/JuneYaooo/rea-video?style=flat-square&label=%E2%98%85)](https://github.com/JuneYaooo/rea-video/stargazers) |
 | [**rea-toon**](https://github.com/JuneYaooo/rea-toon) | AI 拆解学习短剧：为什么火、剧本怎么写、每一镜怎么拍<br>Break down short dramas with AI: why they go viral, how the script is written, and how every shot is filmed. | [![Stars](https://img.shields.io/github/stars/JuneYaooo/rea-toon?style=flat-square&label=%E2%98%85)](https://github.com/JuneYaooo/rea-toon/stargazers) |
 | [**capsule-cinema**](https://github.com/JuneYaooo/capsule-cinema) | 把视频做成模版，一次配方无限视频<br>Turn videos into templates. One recipe, unlimited videos. | [![Stars](https://img.shields.io/github/stars/JuneYaooo/capsule-cinema?style=flat-square&label=%E2%98%85)](https://github.com/JuneYaooo/capsule-cinema/stargazers) |
+| [**fixslop**](https://github.com/JuneYaooo/fixslop) | AI 视频局部崩坏不用重抽：定位到帧，只修坏掉的几秒，其余画面、花字和音乐不动<br>Fix the broken seconds of an AI video instead of re-rolling it; every other frame, caption, and music track stays untouched. | [![Stars](https://img.shields.io/github/stars/JuneYaooo/fixslop?style=flat-square&label=%E2%98%85)](https://github.com/JuneYaooo/fixslop/stargazers) |
 | [**xhs-writer-skill**](https://github.com/JuneYaooo/xhs-writer-skill) | 小红书笔记生成：gpt-image-2 出图，自然语言改稿<br>Create Xiaohongshu posts with gpt-image-2 visuals and natural-language revisions. | [![Stars](https://img.shields.io/github/stars/JuneYaooo/xhs-writer-skill?style=flat-square&label=%E2%98%85)](https://github.com/JuneYaooo/xhs-writer-skill/stargazers) |
 | [**social-account-doctor**](https://github.com/JuneYaooo/social-account-doctor) | 小红书 / 抖音账号诊断、爆款拆解与仿写初稿<br>Audit Xiaohongshu and Douyin accounts, analyze viral posts, and draft adaptations. | [![Stars](https://img.shields.io/github/stars/JuneYaooo/social-account-doctor?style=flat-square&label=%E2%98%85)](https://github.com/JuneYaooo/social-account-doctor/stargazers) |
 | [**self-media-compliance-review**](https://github.com/JuneYaooo/self-media-compliance-review) | 抖音、小红书、视频号、B站与快手的发布前风险审核<br>Review publishing risks for Douyin, Xiaohongshu, WeChat Channels, Bilibili, and Kuaishou. | [![Stars](https://img.shields.io/github/stars/JuneYaooo/self-media-compliance-review?style=flat-square&label=%E2%98%85)](https://github.com/JuneYaooo/self-media-compliance-review/stargazers) |
