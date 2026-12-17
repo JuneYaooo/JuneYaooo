@@ -1,12 +1,12 @@
 # Hi, I'm June 👋 [![Total Stars](https://img.shields.io/github/stars/JuneYaooo?label=%E2%AD%90%20Total%20Stars&style=flat-square)](https://github.com/JuneYaooo?tab=repositories)
 
-技术高敏，行动主义者。把各行各业的经验和流程，做成开源的 Agent 工具。
+技术高敏，行动主义者。喜欢把新技术做成顺手的工具，开源分享。
 
-Sensitive to emerging technology, driven to build. Turning know-how and workflows from different industries into open-source agent tools.
+Sensitive to emerging technology, driven to build. I turn new tech into handy tools and share them as open source.
 
-**传统商业 → 智能组织**：让 Agent 走进真实业务，和团队一起干活。欢迎合作。
+**传统商业 → 智能组织**：把企业自己的经验和流程，做成专属的 Agent，和团队一起干活。欢迎合作。
 
-**Traditional business → intelligent organization**: bringing agents into real operations to work alongside your team. Open to collaboration.
+**Traditional business → intelligent organization**: turning your company's own know-how and workflows into dedicated agents that work alongside your team. Open to collaboration.
 
 ## ☕ 聊一聊 · Coffee Chat
 
