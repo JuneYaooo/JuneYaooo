@@ -1,8 +1,8 @@
 # Hi, I'm June 👋 [![Total Stars](https://img.shields.io/github/stars/JuneYaooo?label=%E2%AD%90%20Total%20Stars&style=flat-square)](https://github.com/JuneYaooo?tab=repositories)
 
-技术高敏，行动主义者。把 LLM 与 Agent 能力做成真正用得上的开源工具。
+技术高敏，行动主义者。把各行各业的经验和流程，做成开源的 Agent 工具。
 
-Sensitive to emerging technology, driven to build. Turning LLM & agent capabilities into practical open-source tools.
+Sensitive to emerging technology, driven to build. Turning know-how and workflows from different industries into open-source agent tools.
 
 **传统商业 → 智能组织**：让 Agent 走进真实业务，和团队一起干活。欢迎合作。
 
