@@ -1,8 +1,8 @@
 # Hi, I'm June 👋 [![Total Stars](https://img.shields.io/github/stars/JuneYaooo?label=%E2%AD%90%20Total%20Stars&style=flat-square)](https://github.com/JuneYaooo?tab=repositories)
 
-技术高敏，行动主义者。喜欢把新技术做成顺手的工具，开源分享。
+技术高敏，行动主义者。关注我，不定期开源一些有趣的东西。
 
-Sensitive to emerging technology, driven to build. I turn new tech into handy tools and share them as open source.
+Sensitive to emerging technology, driven to build. Follow me for fun open-source stuff, released whenever it's ready.
 
 **传统商业 → 智能组织**：把企业自己的经验和流程，做成专属的 Agent，和团队一起干活。欢迎合作。
 
