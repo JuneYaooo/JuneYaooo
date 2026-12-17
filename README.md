@@ -4,9 +4,9 @@
 
 Sensitive to emerging technology, driven to build. Turning LLM & agent capabilities into practical open-source tools.
 
-**传统商业 → 智能组织，欢迎合作。**
+**传统商业 → 智能组织**：让 Agent 走进真实业务，和团队一起干活。欢迎合作。
 
-**Traditional business → intelligent organization. Open to collaboration.**
+**Traditional business → intelligent organization**: bringing agents into real operations to work alongside your team. Open to collaboration.
 
 ## ☕ 聊一聊 · Coffee Chat
 
