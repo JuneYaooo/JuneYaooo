@@ -4,6 +4,10 @@
 
 Sensitive to emerging technology, driven to build. Turning LLM & agent capabilities into practical open-source tools.
 
+**传统商业 → 智能组织，欢迎合作。**
+
+**Traditional business → intelligent organization. Open to collaboration.**
+
 ## ☕ 聊一聊 · Coffee Chat
 
 欢迎约线上 / 线下交流：聊想法、合作、咨询，或者只是认识一下。<br>
