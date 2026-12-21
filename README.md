@@ -10,8 +10,8 @@ Sensitive to emerging technology, driven to build. Follow me for fun open-source
 
 ## ☕ 聊一聊 · Coffee Chat
 
-欢迎约线上 / 线下交流：聊想法、合作、咨询，或者只是认识一下。<br>
-Happy to meet online or in person for ideas, collaboration, consulting, or just to say hi.
+欢迎约线上 / 线下交流：聊想法、开源合作、商业合作、咨询，或者只是认识一下。<br>
+Happy to meet online or in person for ideas, open-source collaboration, business partnerships, consulting, or just to say hi.
 
 📮 [Juneyaooo@gmail.com](mailto:Juneyaooo@gmail.com)
 
